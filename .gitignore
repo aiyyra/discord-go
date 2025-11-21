@@ -1,0 +1,8 @@
+# Ignore MP3 audio files (keep directory structure with .gitkeep files)
+*.mp3
+
+# Ignore local config with secrets
+/config.json
+
+# Optional: keep system files out
+.DS_Store
